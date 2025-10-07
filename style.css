@@ -1,0 +1,172 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Montserrat:wght@400;700&display=swap");
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #121212;
+  color: #eaeaea;
+  font-family: "Lato", sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  padding-top: 80px;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1a1a2e;
+  padding: 15px 5%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  box-sizing: border-box;
+}
+
+.logo a {
+  font-family: "Montserrat", sans-serif;
+  color: #bb86fc;
+  text-decoration: none;
+  font-size: 1.8rem;
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+
+.logo a:hover {
+  color: #eaeaea;
+}
+
+.secoes_links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+.secoes_links li {
+  margin-left: 30px;
+}
+
+.secoes_links a {
+  font-family: "Lato", sans-serif;
+  color: #eaeaea;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: 400;
+  position: relative;
+  padding-bottom: 5px;
+  transition: color 0.3s ease;
+}
+
+.secoes_links a:hover {
+  color: #bb86fc;
+}
+
+.secoes_links a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: #bb86fc;
+  transition: width 0.3s ease;
+}
+
+.secoes_links a:hover::after {
+  width: 100%;
+}
+
+.secao {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  box-sizing: border-box;
+  scroll-margin-top: 80px;
+}
+
+.container {
+  max-width: 800px;
+  width: 100%;
+  text-align: left;
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+h1 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 3rem;
+  font-weight: 700;
+  color: #bb86fc;
+  text-align: center;
+  border-bottom: 2px solid #3700b3;
+  padding-bottom: 10px;
+}
+
+h1 + h3 {
+  text-align: center;
+  font-weight: 300;
+  font-style: italic;
+  color: #cfd8dc;
+  margin-top: -10px;
+  margin-bottom: 40px;
+}
+
+h2 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #3700b3;
+  border-left: 4px solid #bb86fc;
+  padding-left: 15px;
+}
+
+h3 {
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: #b0bec5;
+}
+
+#Contato .container {
+  text-align: center;
+}
+
+#Contato h2 {
+  border-left: none;
+  padding-left: 0;
+}
+
+.contact-links {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.contact-links a {
+  text-decoration: none;
+  margin: 0 15px;
+}
+
+.contact-links i {
+  font-size: 3rem;
+  color: #bb86fc;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.contact-links i:hover {
+  color: #eaeaea;
+  transform: scale(1.1);
+}
